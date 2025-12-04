@@ -1,0 +1,6 @@
+nc: 1
+names: ['particle']
+
+train: C:/Work/Particle-Detection/datasets/data/train
+val: C:/Work/Particle-Detection/datasets/data/val
+test: C:/Work/Particle-Detection/datasets/data/test
